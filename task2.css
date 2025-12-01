@@ -1,0 +1,29 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10pt;
+    background: linear-gradient(red,purple,green);
+}
+
+header{
+    height: 50px;
+    line-height: 50px;
+    background-color: blue;
+    color: white;
+    font-size: 15pt;
+    font-weight: bold;
+}
+footer{
+    text-align: center;
+    justify-content: center;
+    background-color: blue;
+    color: white;
+    line-height: 30px;
+    font-size: 9pt;
+    height: 30px;
+}
+section{
+    height: calc(100%-80px);
+    overflow: auto;
+}
